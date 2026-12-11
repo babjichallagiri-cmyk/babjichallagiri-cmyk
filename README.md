@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Babji Challagiri 👋
 
-<!--
-**babjichallagiri-cmyk/babjichallagiri-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Developer based in Columbus, Ohio. MS in Computer Science, Wright State University.
 
-Here are some ideas to get you started:
+## What I do
+- Build and maintain Java applications and web front ends
+- Convert and modernize legacy code (e.g., Groovy to Java)
+- Write and maintain API documentation (OpenAPI/Swagger)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+- **Languages:** Java, Groovy, SQL
+- **Web/Tools:** Vaadin, REST APIs, OpenAPI/Swagger, Git
+- **Cloud:** AWS (working toward AWS Certified Developer – Associate)
+
+## Certifications
+- Oracle Certified Professional, Java SE 17
+
+## Projects
+- [java-task-cli](https://github.com/babjichallagiri-cmyk/java-task-cli): command-line task manager in plain Java 17
+- [java-notes-api](https://github.com/babjichallagiri-cmyk/java-notes-api): small REST API using only the JDK
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/challagiri-babji--b3h7685/)
